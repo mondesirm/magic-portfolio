@@ -54,7 +54,7 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
     image: "/images/og/home.jpg",
     label: t("home.label"),
     title: t("home.title", { name: person.name }),
-    description: t("home.description", { role: person.role }),
+    description: t("home.description", { name: person.name, role: person.role }),
     headline: <RichText>{(tags) => t.rich("home.headline", tags)}</RichText>,
     featured: {
       display: true,
@@ -77,42 +77,6 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
       </RichText>
     ),
     latest: t("home.latest"),
-  };
-
-  const booking: Book = {
-    path: "/book",
-    image: "/images/og/home.jpg",
-    label: t("book.label"),
-    title: t("book.title", { name: person.name }),
-    description: t("book.description", { name: person.name }),
-    cta: t("book.cta"),
-    section: {
-      title: t("book.section.title"),
-      description: <RichText>{(tags) => t.rich("book.section.description", tags)}</RichText>,
-    },
-    cards: [
-      {
-        title: t("book.cards.0.title"),
-        description: <RichText>{(tags) => t.rich("book.cards.0.description", tags)}</RichText>,
-        duration: t("book.cards.0.duration"),
-        bestFor: t("book.cards.0.bestFor"),
-        href: "https://cal.eu/mondesirm/discovery-call",
-      },
-      {
-        title: t("book.cards.1.title"),
-        description: <RichText>{(tags) => t.rich("book.cards.1.description", tags)}</RichText>,
-        duration: t("book.cards.1.duration"),
-        bestFor: t("book.cards.1.bestFor"),
-        href: "https://cal.eu/mondesirm/project-scoping-call",
-      },
-      {
-        title: t("book.cards.2.title"),
-        description: <RichText>{(tags) => t.rich("book.cards.2.description", tags)}</RichText>,
-        duration: t("book.cards.2.duration"),
-        bestFor: t("book.cards.2.bestFor"),
-        href: "https://cal.eu/mondesirm/automation-crm-audit",
-      },
-    ],
   };
 
   const about: About = {
@@ -146,7 +110,6 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
           {(tags) =>
             t.rich("about.intro.description", {
               ...tags,
-              firstName: person.firstName,
               location: person.location.split("/")[1]?.replace("_", " "),
               role: person.role,
             })
@@ -293,6 +256,42 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
         },
       ],
     },
+  };
+
+  const booking: Book = {
+    path: "/book",
+    image: "/images/og/home.jpg",
+    label: t("book.label"),
+    title: t("book.title", { name: person.name }),
+    description: t("book.description", { name: person.name }),
+    cta: t("book.cta"),
+    section: {
+      title: t("book.section.title"),
+      description: <RichText>{(tags) => t.rich("book.section.description", tags)}</RichText>,
+    },
+    cards: [
+      {
+        title: t("book.cards.0.title"),
+        description: <RichText>{(tags) => t.rich("book.cards.0.description", tags)}</RichText>,
+        duration: t("book.cards.0.duration"),
+        bestFor: t("book.cards.0.bestFor"),
+        href: "https://cal.eu/mondesirm/discovery-call",
+      },
+      {
+        title: t("book.cards.1.title"),
+        description: <RichText>{(tags) => t.rich("book.cards.1.description", tags)}</RichText>,
+        duration: t("book.cards.1.duration"),
+        bestFor: t("book.cards.1.bestFor"),
+        href: "https://cal.eu/mondesirm/project-scoping-call",
+      },
+      {
+        title: t("book.cards.2.title"),
+        description: <RichText>{(tags) => t.rich("book.cards.2.description", tags)}</RichText>,
+        duration: t("book.cards.2.duration"),
+        bestFor: t("book.cards.2.bestFor"),
+        href: "https://cal.eu/mondesirm/automation-crm-audit",
+      },
+    ],
   };
 
   const work: Work = {

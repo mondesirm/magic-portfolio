@@ -17,7 +17,7 @@
   "home": {
     "label": "Accueil",
     "title": "Le portfolio de {name}",
-    "description": "Site portfolio présentant mon travail en tant que {role}.",
+    "description": "Le portfolio de {name}, présentant son travail en tant que {role}.",
     "headline": "Transformez vos processus opérationnels",
     "featured": {
       "title": "Mix Massage Art",
@@ -35,7 +35,7 @@
     },
     "intro": {
       "title": "Introduction",
-      "description": "{firstName} est un {role} basé sur {location}, avec une passion pour intégrer des outils numériques dans les processus métier. Son travail couvre la conception d'applications Web et mobile, l'automatisation et la création de sites Web pour les petites entreprises."
+      "description": "Je suis un {role} basé sur {location}, avec une passion pour intégrer des outils numériques dans les processus métier. Mon travail couvre la conception d'applications Web et mobile, l'automatisation et la création de sites Web pour les petites entreprises."
     },
     "work": {
       "title": "Expériences professionnelles",

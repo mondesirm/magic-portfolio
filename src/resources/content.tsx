@@ -51,7 +51,7 @@ const home: Home = {
   image: "/images/og/home.png",
   label: "Home",
   title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
+  description: `${person.name}'s portfolio, showcasing his work as a ${person.role}`,
   headline: <>Streamlining Repetitive Tasks</>,
   featured: {
     display: true,
@@ -100,10 +100,9 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        {person.firstName} is a {person.location.split("/")[1]?.replace("_", " ")}-based{" "}
-        {person.role}, with a passion for integrating digital tools into business processes. His
-        work covers Web and mobile application design, automation, and website creation for small
-        businesses.
+        I am a {person.location.split("/")[1]?.replace("_", " ")}-based {person.role}, with a
+        passion for integrating digital tools into business processes. My work covers Web and mobile
+        application design, automation, and website creation for small businesses.
       </>
     ),
   },

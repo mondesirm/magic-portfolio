@@ -17,7 +17,7 @@
   "home": {
     "label": "Home",
     "title": "{name}'s Portfolio",
-    "description": "Portfolio website showcasing my work as a {role}",
+    "description": "{name}'s portfolio, showcasing his work as a {role}",
     "headline": "Streamlining Repetitive Tasks",
     "featured": {
       "title": "Mix Massage Art",
@@ -35,7 +35,7 @@
     },
     "intro": {
       "title": "Introduction",
-      "description": "{firstName} is a {location}-based {role}, with a passion for integrating digital tools into business processes. His work covers Web and mobile application design, automation, and website creation for small businesses."
+      "description": "I am a {location}-based {role}, with a passion for integrating digital tools into business processes. My work covers Web and mobile application design, automation, and website creation for small businesses."
     },
     "work": {
       "title": "Work Experience",
