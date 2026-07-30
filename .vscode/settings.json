@@ -9,5 +9,8 @@
   },
   "i18n-ally.keystyle": "nested",
   "i18n-ally.localesPaths": ["messages", "src/i18n"],
-  "js/ts.tsdk.path": "node_modules\\typescript\\lib"
+  "js/ts.tsdk.path": "node_modules\\typescript\\lib",
+  "path-intellisense.mappings": {
+    "/": "${workspaceFolder}/public"
+  }
 }

@@ -1,9 +1,9 @@
 import {
   AvatarGroup,
+  Carousel,
   Column,
   Heading,
   Line,
-  Media,
   Meta,
   Row,
   Schema,
@@ -117,8 +117,16 @@ export default async function Project({ params }: PageProps) {
         </Row>
       </Row>
 
-      {post.metadata.images.length > 0 && (
-        <Media priority aspectRatio="16 / 9" radius="m" alt="image" src={post.metadata.images[0]} />
+      {!!post.metadata.images.length && (
+        <Carousel
+          aspectRatio="16/9"
+          indicator="thumbnail"
+          play={{ auto: true, interval: 5000, controls: true, progress: true }}
+          items={post.metadata.images.map((slide, i) => ({
+            slide,
+            alt: `${post.metadata.title} - Image ${++i}`,
+          }))}
+        />
       )}
 
       <Column style={{ margin: "auto" }} as="article" maxWidth="xs">
