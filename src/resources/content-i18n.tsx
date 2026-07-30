@@ -247,7 +247,7 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
           // optional: leave the array empty if you don't want to display images
           images: [
             {
-              src: "/images/projects/mixmassage.art/cover.gif",
+              src: "/images/projects/mixmassage.art/og.gif",
               alt: "Mix Massage Art",
               width: 16,
               height: 9,

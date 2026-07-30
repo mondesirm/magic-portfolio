@@ -130,10 +130,10 @@ const about: About = {
         images: [
           // optional: leave the array empty if you don't want to display images
           {
-            src: "/images/projects/mixmassage.art/cover.gif",
+            src: "/images/projects/mixmassage.art/logo.png",
             alt: "Mix Massage Art",
-            width: 16,
-            height: 9,
+            width: 3,
+            height: 3,
           },
         ],
       },
@@ -292,8 +292,8 @@ const about: About = {
         // optional: leave the array empty if you don't want to display images
         images: [
           {
-            src: "/images/projects/mixmassage.art/cover.gif",
-            alt: "Project image",
+            src: "/images/projects/mixmassage.art/og.gif",
+            alt: "Mix Massage Art",
             width: 16,
             height: 9,
           },
