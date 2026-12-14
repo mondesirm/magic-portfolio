@@ -1,6 +1,6 @@
 "use client";
 
-import { type Theme, ToggleButton, useTheme } from "@once-ui-system/core";
+import { Icon, type Theme, ToggleButton, useTheme } from "@once-ui-system/core";
 import type React from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
@@ -12,20 +12,20 @@ export const ThemeToggle: React.FC = ({ options }: { options?: KeyframeAnimation
   const { theme, setTheme } = useTheme();
   const [currentTheme, setCurrentTheme] = useState("light");
 
-  const icon = currentTheme === "dark" ? "light" : "dark";
   const nextTheme = currentTheme === "light" ? "dark" : "light";
+  const iconState = currentTheme === "dark" ? "dark" : "light";
 
   const animate = useCallback(
     (fn: () => void) => {
-      if (!ref.current) return fn();
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      if (reduceMotion || !ref.current || !document.startViewTransition) return fn();
 
       const { top, left, width, height } = ref.current.getBoundingClientRect();
       const [x, y] = [left + width / 2, top + height / 2];
       const vw = visualViewport?.width ?? innerWidth;
       const vh = visualViewport?.height ?? innerHeight;
       const radius = Math.hypot(Math.max(x, vw - x), Math.max(y, vh - y));
-
-      if (!document.startViewTransition) return fn();
 
       const root = document.documentElement;
       root.setAttribute("data-theme-transition", "true");
@@ -75,9 +75,14 @@ export const ThemeToggle: React.FC = ({ options }: { options?: KeyframeAnimation
   return (
     <ToggleButton
       ref={ref}
-      prefixIcon={icon}
+      className="theme-swap"
       onClick={() => setMode(nextTheme)}
       aria-label={`Switch to ${nextTheme} mode`}
-    />
+    >
+      <span className="icon-swap" data-state={iconState}>
+        <Icon name="light" size="s" decorative />
+        <Icon name="dark" size="s" decorative />
+      </span>
+    </ToggleButton>
   );
 };
