@@ -144,7 +144,7 @@ export const Mailchimp: React.FC<
         <Row
           id="mc_embed_signup_scroll"
           fillWidth
-          maxWidth={24}
+          maxWidth="24rem"
           s={{ direction: "column" }}
           gap="8"
         >

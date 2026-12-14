@@ -5,10 +5,10 @@ import {
   Flex,
   IconButton,
   Row,
-  ScrollToTop,
   SegmentedControl,
   ToggleButton,
 } from "@once-ui-system/core";
+import { ScrollToTop } from "@once-ui-system/blocks";
 import { useParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useEffect, useState, useTransition } from "react";
@@ -215,12 +215,13 @@ export function Header() {
             >
               <SegmentedControl
                 compact
-                selected={locale}
+                sliding={false}
+                value={locale}
                 buttons={routing.locales.map((value) => ({
                   value,
                   label: value.toUpperCase(),
                 }))}
-                onToggle={onToggle}
+                onValueChange={onToggle}
                 className={(isPending && "pointer-events-none opacity-60") || ""}
               />
             </Row>

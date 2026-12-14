@@ -72,7 +72,7 @@ export default async function Post({ params }: PageProps) {
 
   return (
     <Row fillWidth>
-      <Row maxWidth={12} m={{ hide: true }} />
+      <Row maxWidth="12rem" m={{ hide: true }} />
 
       <Row fillWidth horizontal="center">
         <Column as="section" maxWidth="m" horizontal="center" gap="l" paddingTop="24">
@@ -169,7 +169,7 @@ export default async function Post({ params }: PageProps) {
       </Row>
 
       <Column
-        maxWidth={12}
+        maxWidth="12rem"
         paddingLeft="40"
         fitHeight
         position="sticky"
