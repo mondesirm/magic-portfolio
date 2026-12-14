@@ -24,7 +24,17 @@
       "subtitle": "En vedette"
     },
     "subline": "Je m'appelle {firstName}, un {role} en banlieue parisienne, <br></br>spécialisé dans l'automatisation de processus métier <br></br>et la digitalisation de commerces.",
-    "latest": "Derniers articles"
+    "latest": "Derniers articles",
+    "now": {
+      "title": "En ce moment",
+      "description": "Ingénieur en intégration d'IA chez _decode pro, à Paris."
+    },
+    "dimensions": {
+      "tech": "Tech",
+      "art": "Art",
+      "music": "Musique",
+      "lab": "Lab"
+    }
   },
   "about": {
     "label": "À propos",
@@ -33,9 +43,10 @@
     "calendar": {
       "title": "Planifiez un appel"
     },
+    "role": "Ingénieur en intégration d'IA",
     "intro": {
       "title": "Introduction",
-      "description": "Je suis un {role} basé sur {location}, avec une passion pour intégrer des outils numériques dans les processus métier. Mon travail couvre la conception d'applications Web et mobile, l'automatisation et la création de sites Web pour les petites entreprises."
+      "description": "Je suis ingénieur en intégration d'IA chez _decode pro, à Paris. En 6e, j'ai découvert que je pouvais programmer des jeux sur une calculatrice : pour la première fois, une machine faisait exactement ce que je lui demandais. Sites, automatisations, intégrations : le même réflexe, avec d'autres outils."
     },
     "work": {
       "title": "Expériences professionnelles",
@@ -86,27 +97,13 @@
       ]
     },
     "studies": {
-      "title": "Formations",
+      "title": "Formation",
       "courses": [
         {
-          "timeframe": "2026 → 2027",
-          "degree": "Mastère Expert NoCode, Automation & IA"
+          "degree": "Mastère Expert NoCode, Automation & IA, .decode, 2026–2027"
         },
         {
-          "timeframe": "2020 → 2023",
-          "degree": "Bachelor et Mastère Ingénierie du Web",
-          "achievements": [
-            "Développement full stack : frameworks <b>JS</b> / <b>PHP</b> / <b>Django</b>, dont un réalisé from scratch",
-            "Applications en temps réel : <b>React Native</b>, <b>Flutter</b> / <b>SSE</b>, polling, <b>WebRTC</b> et <b>WebSocket</b>",
-            "Ingénierie DevOps (environnements et cloud) : <b>Docker</b>, <b>Kubernetes</b>, <b>Azure</b> et <b>Terraform</b>"
-          ]
-        },
-        {
-          "timeframe": "2016 → 2020",
-          "degree": "BAC STI2D Option SIN + BTS SIO Option SLAM",
-          "achievements": [
-            "Contrôle d'une main robotique imprimée en 3D par une application sur <b>Android</b>, via <b>Bluetooth</b>, ou par des capteurs d'activité musculaire : logique développée avec <b>Arduino</b>"
-          ]
+          "degree": "ESGI, Paris, 2020–2023. TODO Malik : confirmer le diplôme que ces dates couvrent. Pas rédigé comme un Master terminé."
         }
       ]
     },
@@ -123,9 +120,9 @@
     }
   },
   "book": {
-    "label": "Réserver",
-    "title": "Réserver un appel avec {name}",
-    "description": "Commencez par un appel découverte à faible engagement, puis passez au cadrage de projet ou à un audit d'automatisation quand vous avez besoin de plus de profondeur.",
+    "label": "Contact",
+    "title": "Contact",
+    "description": "Réservez un appel, ou retrouvez-moi sur LinkedIn et GitHub.",
     "cta": "Réserver un appel",
     "section": {
       "title": "Choisissez le bon appel",
@@ -172,5 +169,40 @@
   "projectCard": {
     "label": "Lire l'étude de cas",
     "link": "Voir le projet"
+  },
+  "tech": {
+    "label": "Tech",
+    "title": "Tech",
+    "description": "Intégrations, automatisations et sites.",
+    "intro": "Intégrations, automatisations et sites. Les études de cas sont listées ici. Les notes plus courtes, dont Raycast × Cal.com sur Windows, sont sur le blog.",
+    "notes": "Lire les notes"
+  },
+  "art": {
+    "label": "Art",
+    "title": "Art",
+    "description": "Travail visuel. Rien n'est publié ici pour l'instant.",
+    "intro": "TODO Malik : quels travaux visuels peuvent être publiés (pièces, séries, format). Aucune œuvre n'est listée sur cette page."
+  },
+  "music": {
+    "label": "Musique",
+    "title": "Musique",
+    "description": "Musique. Rien n'est publié ici pour l'instant.",
+    "intro": "TODO Malik : ce qui a sa place ici (instrument, production, écoute) et ce qui peut être publié. Aucun morceau ni crédit n'est listé."
+  },
+  "lab": {
+    "label": "Lab",
+    "title": "Lab",
+    "description": "Des projets à côté des missions.",
+    "intro": "Des projets à côté des missions.",
+    "items": [
+      {
+        "title": "Main robotique",
+        "body": "Une main robotique imprimée en 3D, contrôlée par une application Android, en Bluetooth, ou par des capteurs d'activité musculaire. La logique tourne sur Arduino."
+      },
+      {
+        "title": "Jeux sur calculatrice",
+        "body": "En 6e, j'ai programmé des jeux sur une calculatrice. Le récit est sur la page À propos. TODO Malik : nommer un programme à montrer ici, s'il y en a un."
+      }
+    ]
   }
 }

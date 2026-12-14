@@ -24,7 +24,17 @@
       "subtitle": "Featured work"
     },
     "subline": "I'm {firstName}, a {role} in the suburbs of Paris,<br></br>specializing in <b>Business Process Automation</b><br></br>and the digitalization of businesses.",
-    "latest": "Latest from the blog"
+    "latest": "Latest from the blog",
+    "now": {
+      "title": "Now",
+      "description": "AI Integration Engineer at _decode pro, in Paris."
+    },
+    "dimensions": {
+      "tech": "Tech",
+      "art": "Art",
+      "music": "Music",
+      "lab": "Lab"
+    }
   },
   "about": {
     "label": "About",
@@ -33,9 +43,10 @@
     "calendar": {
       "title": "Schedule a call"
     },
+    "role": "AI Integration Engineer",
     "intro": {
       "title": "Introduction",
-      "description": "I am a {location}-based {role}, with a passion for integrating digital tools into business processes. My work covers Web and mobile application design, automation, and website creation for small businesses."
+      "description": "I'm an AI Integration Engineer at _decode pro, in Paris. In 6th grade I found out I could program games on a calculator — the first time a machine did exactly what I asked. Sites, automations, and integrations since then are the same habit."
     },
     "work": {
       "title": "Work Experience",
@@ -82,24 +93,13 @@
       ]
     },
     "studies": {
-      "title": "Studies",
+      "title": "Education",
       "courses": [
         {
-          "degree": "Master's Degree in No-Code, Automation & AI"
+          "degree": "Mastère (5th-year programme), .decode, 2026–2027"
         },
         {
-          "degree": "Bachelor and Master's Degree in Web Engineering",
-          "achievements": [
-            "Full-stack development: <b>JS</b> / <b>PHP</b> / <b>Django</b> frameworks, including one built from scratch",
-            "Real-time applications: <b>React Native</b>, <b>Flutter</b> / <b>SSE</b>, polling, <b>WebRTC</b> and <b>WebSocket</b>",
-            "DevOps Engineering (environments and cloud): <b>Docker</b>, <b>Kubernetes</b>, <b>Azure</b> and <b>Terraform</b>"
-          ]
-        },
-        {
-          "degree": "BAC STI2D Option SIN + BTS SIO Option SLAM",
-          "achievements": [
-            "Controlling a 3D-printed robotic hand via an <b>Android</b> app, <b>Bluetooth</b>, or muscle activity sensors: logic developed with <b>Arduino</b>"
-          ]
+          "degree": "ESGI, Paris, 2020–2023. TODO for Malik: confirm the diploma these dates support. Not stated as a completed Master's."
         }
       ]
     },
@@ -116,9 +116,9 @@
     }
   },
   "book": {
-    "label": "Book",
-    "title": "Book a call with {name}",
-    "description": "Start with a low-friction discovery call, then move into project scoping or an automation audit when you need more depth.",
+    "label": "Contact",
+    "title": "Contact",
+    "description": "Book a call, or find me on LinkedIn and GitHub.",
     "cta": "Book a call",
     "section": {
       "title": "Choose the right call",
@@ -165,5 +165,40 @@
   "projectCard": {
     "label": "Read Case Study",
     "link": "View Project"
+  },
+  "tech": {
+    "label": "Tech",
+    "title": "Tech",
+    "description": "Integrations, automations, and websites.",
+    "intro": "Integrations, automations, and websites. Case studies are listed here. Shorter notes, including Raycast × Cal.com on Windows, are on the blog.",
+    "notes": "Read the notes"
+  },
+  "art": {
+    "label": "Art",
+    "title": "Art",
+    "description": "Visual work. Nothing is published here yet.",
+    "intro": "TODO for Malik: what visual work can be published (pieces, series, format). No artwork is listed on this page."
+  },
+  "music": {
+    "label": "Music",
+    "title": "Music",
+    "description": "Music. Nothing is published here yet.",
+    "intro": "TODO for Malik: what belongs here (instrument, production, listening) and what can be published. No tracks or credits are listed."
+  },
+  "lab": {
+    "label": "Lab",
+    "title": "Lab",
+    "description": "Projects aside from client work.",
+    "intro": "Projects aside from client work.",
+    "items": [
+      {
+        "title": "Robotic hand",
+        "body": "A 3D-printed robotic hand, controlled from an Android app, over Bluetooth, or from muscle-activity sensors. The logic runs on Arduino."
+      },
+      {
+        "title": "Calculator games",
+        "body": "In 6th grade I programmed games on a calculator. The story is on About. TODO for Malik: name any program that should be shown here."
+      }
+    ]
   }
 }

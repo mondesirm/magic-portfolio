@@ -117,6 +117,16 @@ export interface Home extends BasePageConfig {
   subline: React.ReactNode;
   /** Latest blog posts section */
   latest: string;
+  /** Short current-focus block */
+  now: {
+    title: string;
+    description: React.ReactNode;
+  };
+  /** Links to the dimension routes */
+  dimensions: Array<{
+    label: string;
+    href: `/${string}`;
+  }>;
 }
 
 /**

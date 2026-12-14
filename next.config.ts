@@ -21,6 +21,20 @@ const nextConfig: NextConfig = {
     compiler: "modern",
     silenceDeprecations: ["legacy-js-api"],
   },
+  async redirects() {
+    return [
+      {
+        source: "/:locale(en|fr)/work/raycast-cal",
+        destination: "/:locale/blog/raycast-cal",
+        permanent: false,
+      },
+      {
+        source: "/:locale(en|fr)/projets/raycast-cal",
+        destination: "/:locale/blog/raycast-cal",
+        permanent: false,
+      },
+    ];
+  },
 };
 
 export default withNextIntl(withMDX(nextConfig));
