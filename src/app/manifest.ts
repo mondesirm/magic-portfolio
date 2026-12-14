@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Portfolio de Malik MONDESIR",
     short_name: "Malik M.",
-    description: "Portfolio de Malik MONDESIR, Ingénieur du Web et Webmaster.",
+    description: "Portfolio de Malik MONDESIR, AI Integration Engineer.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

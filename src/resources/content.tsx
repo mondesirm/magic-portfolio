@@ -7,7 +7,7 @@ const person: Person = {
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Web Engineer",
+  role: "AI Integration Engineer",
   avatar: "/images/avatar.jpg",
   email: "contact@mondesirm.me",
   location: "Europe/Paris", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
@@ -51,7 +51,7 @@ const home: Home = {
   image: "/images/og/home.png",
   label: "Home",
   title: `${person.name}'s Portfolio`,
-  description: `${person.name}'s portfolio, showcasing his work as a ${person.role}`,
+  description: `${person.name}'s portfolio, showcasing his work as an ${person.role}`,
   headline: <>Streamlining Repetitive Tasks</>,
   featured: {
     display: true,
@@ -68,9 +68,9 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm {person.firstName}, a {person.role} in the suburbs of Paris, <br />
-      specializing in <b>Business Process Automation</b> <br />
-      and the digitalization of businesses.
+      I'm {person.firstName}, an {person.role} in Paris. <br />I integrate digital tools into
+      business processes, <br />
+      including automation.
     </>
   ),
   latest: "Latest from the blog",
@@ -83,7 +83,7 @@ const about: About = {
   },
   label: "About",
   title: `About ${person.name}`,
-  description: `Meet ${person.name}, ${person.role} from ${person.location.split("/")[1]?.replace("_", " ")}`,
+  description: `Meet ${person.name}, an ${person.role} in ${person.location.split("/")[1]?.replace("_", " ")}`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -100,9 +100,8 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        I am a {person.location.split("/")[1]?.replace("_", " ")}-based {person.role}, with a
-        passion for integrating digital tools into business processes. My work covers Web and mobile
-        application design, automation, and website creation for small businesses.
+        I'm an {person.role} based in {person.location.split("/")[1]?.replace("_", " ")}. I
+        integrate digital tools into business processes: automation, and the interfaces around them.
       </>
     ),
   },
@@ -111,11 +110,18 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        timeframe: ["2023-08", new Date()],
+        timeframe: ["2026-12", new Date()],
+        company: "_decode pro (decode-pro.fr)",
+        role: "AI Integration Engineer",
+        achievements: [],
+        images: [],
+      },
+      {
+        timeframe: ["2023-08", "2026-12"],
         company: "MALIK MONDESIR (EI) · Drancy (93)",
-        role: "Self-employed / Webmaster",
+        role: "Self-employed",
         achievements: [
-          <>Redesign of my portfolio website (v2) and ongoing development of a CRM</>,
+          <>Redesign of my portfolio website (v2) and development of a CRM</>,
           <>Welcoming an intern and rebranding a company in the wellness sector</>,
           <>
             2 websites in the wellness sector, one of which is for an association for the visually
@@ -172,11 +178,12 @@ const about: About = {
             <b>GMA Adequa</b>
           </>,
           <>
-            Three websites developed with <b>Laravel</b>: <b>GMA Adequa</b>, <b>Rentor</b> et{" "}
+            Three websites developed with <b>Laravel</b>: <b>GMA Adequa</b>, <b>Rentor</b> and{" "}
             <b>Triber</b>
           </>,
           <>
-            Two websites developed with <b>WordPress</b>: <b>Vizio</b> et <b>Hackers Corporation</b>
+            Two websites developed with <b>WordPress</b>: <b>Vizio</b> and{" "}
+            <b>Hackers Corporation</b>
           </>,
         ],
         images: [],
@@ -207,13 +214,13 @@ const about: About = {
     courses: [
       {
         timeframe: ["2026", "2027"],
-        school: "École Decode · Paris 11e",
-        degree: "Master's Degree in No-Code, Automation & AI",
+        school: ".decode · Paris 11e",
+        degree: "Mastère (5th-year programme)",
       },
       {
         timeframe: ["2020", "2023"],
         school: "École Supérieure du Génie Informatique · Paris 12e",
-        degree: "Bachelor and Master's Degree in Web Engineering",
+        degree: "Web engineering programme",
         achievements: [
           <>
             Full-stack development: <b>JS</b> / <b>PHP</b> / <b>Django</b> frameworks, including one

@@ -4,7 +4,7 @@
     "description": "La page que vous recherchez n'existe pas."
   },
   "person": {
-    "role": "Ingénieur du Web"
+    "role": "AI Integration Engineer"
   },
   "newsletter": {
     "title": "Abonnez-vous à la newsletter de {firstName}",
@@ -17,34 +17,38 @@
   "home": {
     "label": "Accueil",
     "title": "Le portfolio de {name}",
-    "description": "Le portfolio de {name}, présentant son travail en tant que {role}.",
+    "description": "Le portfolio de {name}, {role}.",
     "headline": "Transformez vos processus opérationnels",
     "featured": {
       "title": "Mix Massage Art",
       "subtitle": "En vedette"
     },
-    "subline": "Je m'appelle {firstName}, un {role} en banlieue parisienne, <br></br>spécialisé dans l'automatisation de processus métier <br></br>et la digitalisation de commerces.",
+    "subline": "Je m'appelle {firstName}. {role} à Paris,<br></br>j'intègre des outils numériques dans les processus métier.",
     "latest": "Derniers articles"
   },
   "about": {
     "label": "À propos",
     "title": "À propos de {name}",
-    "description": "Rencontrez {name}, {role} basé à {location}",
+    "description": "{name}, {role} à {location}.",
     "calendar": {
       "title": "Planifiez un appel"
     },
     "intro": {
       "title": "Introduction",
-      "description": "Je suis un {role} basé sur {location}, avec une passion pour intégrer des outils numériques dans les processus métier. Mon travail couvre la conception d'applications Web et mobile, l'automatisation et la création de sites Web pour les petites entreprises."
+      "description": "Je suis {role}, basé à {location}. J'intègre des outils numériques dans les processus métier : l'automatisation, et les interfaces qui vont avec."
     },
     "work": {
       "title": "Expériences professionnelles",
       "experiences": [
         {
-          "timeframe": "2023/08 → Présent",
-          "role": "Auto-entrepreneur / Webmaster",
+          "role": "AI Integration Engineer",
+          "achievements": []
+        },
+        {
+          "timeframe": "2023/08 → 2026/12",
+          "role": "Auto-entrepreneur",
           "achievements": [
-            "Refonte de mon site portfolio (v2) et développement en cours d'un CRM",
+            "Refonte de mon site portfolio (v2) et développement d'un CRM",
             "Accueil d'une stagiaire et rebranding d'une société dans le milieu du bien-être",
             "2 sites Web dans le domaine du bien-être dont 1 pour une association pour malvoyants",
             "3 autres dans la dératisation et le nettoyage dont l'un est un site e-commerce",
@@ -55,7 +59,7 @@
           "timeframe": "2021/09 → 2023/06",
           "role": "Responsable Technique / Automatisation",
           "achievements": [
-            "Montée en grade vers chef d'équipe et onboarding des nouveaux arrivant",
+            "Passage chef d'équipe et intégration des nouveaux arrivants",
             "Prise en charge des projets clients (contact direct et prise de rendez-vous)",
             "Refonte et intégration <b>WooCommerce</b> pour <b>ProfilPlus Fabricant</b>",
             "Formulaires de demande de partenariat pour <b>Service Limo Car</b> avec <b>Zoho</b>",
@@ -94,7 +98,7 @@
         },
         {
           "timeframe": "2020 → 2023",
-          "degree": "Bachelor et Mastère Ingénierie du Web",
+          "degree": "Parcours ingénierie du web",
           "achievements": [
             "Développement full stack : frameworks <b>JS</b> / <b>PHP</b> / <b>Django</b>, dont un réalisé from scratch",
             "Applications en temps réel : <b>React Native</b>, <b>Flutter</b> / <b>SSE</b>, polling, <b>WebRTC</b> et <b>WebSocket</b>",

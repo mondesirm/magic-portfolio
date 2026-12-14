@@ -4,7 +4,7 @@
     "description": "The page you are looking for does not exist."
   },
   "person": {
-    "role": "Web Engineer"
+    "role": "AI Integration Engineer"
   },
   "newsletter": {
     "title": "Subscribe to {firstName}'s newsletter",
@@ -17,33 +17,37 @@
   "home": {
     "label": "Home",
     "title": "{name}'s Portfolio",
-    "description": "{name}'s portfolio, showcasing his work as a {role}",
+    "description": "{name}'s portfolio, showcasing his work as an {role}",
     "headline": "Streamlining Repetitive Tasks",
     "featured": {
       "title": "Mix Massage Art",
       "subtitle": "Featured work"
     },
-    "subline": "I'm {firstName}, a {role} in the suburbs of Paris,<br></br>specializing in <b>Business Process Automation</b><br></br>and the digitalization of businesses.",
+    "subline": "I'm {firstName}, an {role} in Paris.<br></br>I integrate digital tools into business processes,<br></br>including automation.",
     "latest": "Latest from the blog"
   },
   "about": {
     "label": "About",
     "title": "About {name}",
-    "description": "Meet {name}, {role} from {location}",
+    "description": "Meet {name}, an {role} in {location}",
     "calendar": {
       "title": "Schedule a call"
     },
     "intro": {
       "title": "Introduction",
-      "description": "I am a {location}-based {role}, with a passion for integrating digital tools into business processes. My work covers Web and mobile application design, automation, and website creation for small businesses."
+      "description": "I'm an {role} based in {location}. I integrate digital tools into business processes: automation, and the interfaces around them."
     },
     "work": {
       "title": "Work Experience",
       "experiences": [
         {
-          "role": "Self-employed / Webmaster",
+          "role": "AI Integration Engineer",
+          "achievements": []
+        },
+        {
+          "role": "Self-employed",
           "achievements": [
-            "Redesign of my portfolio website (v2) and ongoing development of a CRM",
+            "Redesign of my portfolio website (v2) and development of a CRM",
             "Welcoming an intern and rebranding a company in the wellness sector",
             "2 websites in the wellness sector, one of which is for an association for the visually impaired",
             "3 others in pest control and cleaning, one of which is an e-commerce site",
@@ -67,8 +71,8 @@
           "achievements": [
             "One site migration from <b>CakePHP</b> to <b>Laravel</b>",
             "One application developed with <b>React Native</b>, <b>Expo</b> and <b>Firebase</b>: <b>GMA Adequa</b>",
-            "Three websites developed with <b>Laravel</b>: <b>GMA Adequa</b>, <b>Rentor</b> et <b>Triber</b>",
-            "Two websites developed with <b>WordPress</b>: <b>Vizio</b> et <b>Hackers Corporation</b>"
+            "Three websites developed with <b>Laravel</b>: <b>GMA Adequa</b>, <b>Rentor</b> and <b>Triber</b>",
+            "Two websites developed with <b>WordPress</b>: <b>Vizio</b> and <b>Hackers Corporation</b>"
           ]
         },
         {
@@ -85,10 +89,10 @@
       "title": "Studies",
       "courses": [
         {
-          "degree": "Master's Degree in No-Code, Automation & AI"
+          "degree": "Mastère (5th-year programme)"
         },
         {
-          "degree": "Bachelor and Master's Degree in Web Engineering",
+          "degree": "Web engineering programme",
           "achievements": [
             "Full-stack development: <b>JS</b> / <b>PHP</b> / <b>Django</b> frameworks, including one built from scratch",
             "Real-time applications: <b>React Native</b>, <b>Flutter</b> / <b>SSE</b>, polling, <b>WebRTC</b> and <b>WebSocket</b>",
