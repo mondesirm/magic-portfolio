@@ -5,7 +5,6 @@ import {
   Column,
   Heading,
   Line,
-  Meta,
   Pulse,
   RevealFx,
   Row,
@@ -21,13 +20,14 @@ import { BookingSection } from "@/components/booking/BookingList";
 import { Projects } from "@/components/work/Projects";
 import { author, baseURL, renderContent, routes } from "@/resources";
 import type { PageProps } from "@/types";
+import { pageMetadata } from "@/utils/pageMetadata";
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations();
   const { home } = renderContent(t);
 
-  return Meta.generate({ ...home, baseURL: `${baseURL}/${locale}` });
+  return pageMetadata({ ...home, baseURL: `${baseURL}/${locale}` });
 }
 
 export default async function Home({ params }: PageProps) {
