@@ -122,13 +122,20 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
       title: t("about.work.title"),
       experiences: [
         {
-          timeframe: ["2023/08", new Date()],
-          company: "MALIK MONDESIR (EI) · Drancy (93)",
+          timeframe: ["2026/12", new Date()],
+          company: "_decode pro (decode-pro.fr)",
           role: t("about.work.experiences.0.role"),
+          achievements: [],
+          images: [],
+        },
+        {
+          timeframe: ["2023/08", "2026/12"],
+          company: "MALIK MONDESIR (EI) · Drancy (93)",
+          role: t("about.work.experiences.1.role"),
           achievements: Array.from({ length: 5 }, (_, index) => (
             // biome-ignore lint/suspicious/noArrayIndexKey: static list
             <RichText key={index}>
-              {(tags) => t.rich(`about.work.experiences.0.achievements.${index}`, tags)}
+              {(tags) => t.rich(`about.work.experiences.1.achievements.${index}`, tags)}
             </RichText>
           )),
           images: [
@@ -144,20 +151,8 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
         {
           company: "Hackers Corporation · Paris 12e",
           timeframe: ["2021/09", "2023/06"],
-          role: t("about.work.experiences.1.role"),
-          achievements: Array.from({ length: 7 }, (_, index) => (
-            // biome-ignore lint/suspicious/noArrayIndexKey: static list
-            <RichText key={index}>
-              {(tags) => t.rich(`about.work.experiences.1.achievements.${index}`, tags)}
-            </RichText>
-          )),
-          images: [],
-        },
-        {
-          company: "Hackers Corporation · Paris 12e",
-          timeframe: ["2021/04", "2021/09"],
           role: t("about.work.experiences.2.role"),
-          achievements: Array.from({ length: 4 }, (_, index) => (
+          achievements: Array.from({ length: 7 }, (_, index) => (
             // biome-ignore lint/suspicious/noArrayIndexKey: static list
             <RichText key={index}>
               {(tags) => t.rich(`about.work.experiences.2.achievements.${index}`, tags)}
@@ -166,13 +161,25 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
           images: [],
         },
         {
-          company: "Hub One · Roissy Charles de Gaulle",
-          timeframe: ["2020/01", "2020/08"],
+          company: "Hackers Corporation · Paris 12e",
+          timeframe: ["2021/04", "2021/09"],
           role: t("about.work.experiences.3.role"),
-          achievements: Array.from({ length: 3 }, (_, index) => (
+          achievements: Array.from({ length: 4 }, (_, index) => (
             // biome-ignore lint/suspicious/noArrayIndexKey: static list
             <RichText key={index}>
               {(tags) => t.rich(`about.work.experiences.3.achievements.${index}`, tags)}
+            </RichText>
+          )),
+          images: [],
+        },
+        {
+          company: "Hub One · Roissy Charles de Gaulle",
+          timeframe: ["2020/01", "2020/08"],
+          role: t("about.work.experiences.4.role"),
+          achievements: Array.from({ length: 3 }, (_, index) => (
+            // biome-ignore lint/suspicious/noArrayIndexKey: static list
+            <RichText key={index}>
+              {(tags) => t.rich(`about.work.experiences.4.achievements.${index}`, tags)}
             </RichText>
           )),
           images: [],
@@ -185,7 +192,7 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
       courses: [
         {
           timeframe: ["2026", "2027"],
-          school: "École Decode · Paris 11e",
+          school: ".decode · Paris 11e",
           degree: t("about.studies.courses.0.degree"),
           achievements: Array.from({ length: 0 }, (_, index) => (
             // biome-ignore lint/suspicious/noArrayIndexKey: static list
