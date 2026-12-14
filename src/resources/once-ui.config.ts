@@ -113,10 +113,10 @@ const effects: EffectsConfig = {
   gradient: {
     display: true,
     opacity: 100,
-    x: 50,
-    y: 60,
-    width: 100,
-    height: 50,
+    x: "50%",
+    y: "60%",
+    width: "100%",
+    height: "50%",
     tilt: 0,
     colorStart: "accent-background-strong",
     colorEnd: "page-background",
@@ -144,9 +144,9 @@ const effects: EffectsConfig = {
   },
   mask: {
     cursor: true,
-    x: 50,
-    y: 0,
-    radius: 100,
+    x: "50%",
+    y: "0%",
+    radius: "100vh",
   },
 };
 
@@ -156,10 +156,10 @@ const mailchimp: MailchimpConfig = {
     gradient: {
       display: true,
       opacity: 90,
-      x: 50,
-      y: 0,
-      width: 50,
-      height: 50,
+      x: "50%",
+      y: "0%",
+      width: "50%",
+      height: "50%",
       tilt: 0,
       colorStart: "accent-background-strong",
       colorEnd: "static-transparent",
@@ -187,9 +187,9 @@ const mailchimp: MailchimpConfig = {
     },
     mask: {
       cursor: true,
-      x: 50,
-      y: 0,
-      radius: 100,
+      x: "50%",
+      y: "0%",
+      radius: "100vh",
     },
   },
 };

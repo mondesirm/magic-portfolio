@@ -214,7 +214,7 @@ export interface About extends BasePageConfig {
       /** Category tags */
       tags?: Array<{
         name: string;
-        icon?: string;
+        icon?: IconName;
       }>;
       /** Images related to the skill */
       images?: Array<{

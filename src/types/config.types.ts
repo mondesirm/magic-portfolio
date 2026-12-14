@@ -1,8 +1,6 @@
 import type {
   Background,
   BorderStyle,
-  ChartMode,
-  ChartVariant,
   NeutralColor,
   ScalingSize,
   Schemes,
@@ -12,6 +10,7 @@ import type {
   Theme,
   TransitionStyle,
 } from "@once-ui-system/core";
+import type { ChartMode, ChartVariant } from "@once-ui-system/core/data";
 import type { NextFontWithVariable } from "next/dist/compiled/@next/font";
 
 /**
