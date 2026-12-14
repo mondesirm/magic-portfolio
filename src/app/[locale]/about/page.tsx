@@ -7,7 +7,6 @@ import {
   Icon,
   IconButton,
   Media,
-  Meta,
   Pulse,
   Row,
   Schema,
@@ -23,13 +22,14 @@ import styles from "@/components/about/about.module.scss";
 import TableOfContents from "@/components/about/TableOfContents";
 import { author, baseURL, renderContent } from "@/resources";
 import type { PageProps } from "@/types";
+import { pageMetadata } from "@/utils/pageMetadata";
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations();
   const { about } = renderContent(t);
 
-  return Meta.generate({ ...about, baseURL: `${baseURL}/${locale}` });
+  return pageMetadata({ ...about, baseURL: `${baseURL}/${locale}` });
 }
 
 export default async function About({ params }: PageProps) {

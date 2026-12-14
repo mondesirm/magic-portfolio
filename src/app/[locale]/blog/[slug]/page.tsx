@@ -5,7 +5,6 @@ import {
   HeadingNav,
   Line,
   Media,
-  Meta,
   Row,
   Schema,
   SmartLink,
@@ -21,6 +20,7 @@ import { routing } from "@/i18n/routing";
 import { author, baseURL, renderContent } from "@/resources";
 import type { PageProps, Params } from "@/types";
 import { formatDate } from "@/utils/formatDate";
+import { pageMetadata } from "@/utils/pageMetadata";
 import { getPosts } from "@/utils/utils";
 
 export async function generateStaticParams(): Promise<Params[]> {
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const t = await getTranslations();
   const { blog } = renderContent(t);
 
-  return Meta.generate({
+  return pageMetadata({
     baseURL: `${baseURL}/${locale}`,
     path: `${blog.path}/${post.slug}`,
     image: post.metadata.image || `/api/og/generate?title=${post.metadata.title}`,
@@ -144,7 +144,7 @@ export default async function Post({ params }: PageProps) {
 
           <ShareSection
             title={post.metadata.title}
-            url={`${baseURL}/${locale}/${blog.path}/${post.slug}`}
+            url={`${baseURL}/${locale}${blog.path}/${post.slug}`}
           />
 
           <Column fillWidth gap="40" horizontal="center" marginTop="40">

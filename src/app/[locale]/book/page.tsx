@@ -1,16 +1,17 @@
-import { Column, Heading, Meta, RevealFx, Schema, Text } from "@once-ui-system/core";
+import { Column, Heading, RevealFx, Schema, Text } from "@once-ui-system/core";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { BookingSection } from "@/components/booking/BookingList";
 import { author, baseURL, renderContent } from "@/resources";
 import type { PageProps } from "@/types";
+import { pageMetadata } from "@/utils/pageMetadata";
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations();
   const { booking } = renderContent(t);
 
-  return Meta.generate({ ...booking, baseURL: `${baseURL}/${locale}` });
+  return pageMetadata({ ...booking, baseURL: `${baseURL}/${locale}` });
 }
 
 export default async function BookPage({ params }: PageProps) {
