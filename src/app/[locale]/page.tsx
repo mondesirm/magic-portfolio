@@ -1,17 +1,17 @@
 import {
   Avatar,
-  Badge,
   Button,
   Column,
   Heading,
   Line,
   Meta,
-  Pulse,
-  RevealFx,
   Row,
+  StatusIndicator,
+  Tag,
   Schema,
   Text,
 } from "@once-ui-system/core";
+import { RevealFx } from "@once-ui-system/fx";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Mailchimp } from "@/components";
@@ -44,7 +44,8 @@ export default async function Home({ params }: PageProps) {
         <Column maxWidth="s" align="center">
           {home.featured.display && (
             <RevealFx center fillWidth paddingY="32">
-              <Badge
+              <Tag
+                variant="announce"
                 paddingX="8"
                 paddingY="4"
                 background="brand-alpha-weak"
@@ -52,12 +53,12 @@ export default async function Home({ params }: PageProps) {
                 textVariant="label-default-s"
                 href={`/${locale}${home.featured.href}`}
               >
-                <Pulse size="s" />
+                <StatusIndicator pulse size="s" />
 
                 <Row paddingY="2" marginLeft="4">
                   {home.featured.title}
                 </Row>
-              </Badge>
+              </Tag>
             </RevealFx>
           )}
 
@@ -67,13 +68,13 @@ export default async function Home({ params }: PageProps) {
             </Heading>
           </RevealFx>
 
-          <RevealFx delay={0.2} translateY="8" fillWidth horizontal="center" paddingBottom="32">
+          <RevealFx delay={200} translateY="8" fillWidth horizontal="center" paddingBottom="32">
             <Text wrap="balance" onBackground="neutral-weak" variant="heading-default-xl">
               {home.subline}
             </Text>
           </RevealFx>
 
-          <RevealFx delay={0.4} paddingTop="12" horizontal="center" paddingLeft="12">
+          <RevealFx delay={400} paddingTop="12" horizontal="center" paddingLeft="12">
             <Row gap="12" wrap horizontal="center" vertical="center">
               <Button
                 id={about.label}
@@ -114,22 +115,22 @@ export default async function Home({ params }: PageProps) {
         </Column>
       </Column>
 
-      <RevealFx delay={0.4} translateY={8}>
+      <RevealFx delay={400} translateY="8rem">
         <BookingSection cards={booking.cards} />
       </RevealFx>
 
-      {/* <RevealFx delay={0.4} translateY={8} center>
+      {/* <RevealFx delay={400} translateY="8rem" center>
         <BookingHoverCards cards={booking.cards} />
       </RevealFx> */}
 
-      <RevealFx delay={0.6} translateY={8}>
+      <RevealFx delay={600} translateY="8rem">
         <Projects range={[1, 1]} locale={locale} />
       </RevealFx>
 
       {routes["/blog"] && (
         <Column fillWidth gap="24" marginBottom="l">
           <Row fillWidth paddingRight="64">
-            <Line maxWidth={48} />
+            <Line maxWidth="48rem" />
           </Row>
 
           <Row fillWidth gap="24" marginTop="40" s={{ direction: "column" }}>
@@ -145,7 +146,7 @@ export default async function Home({ params }: PageProps) {
           </Row>
 
           <Row fillWidth paddingLeft="64" horizontal="end">
-            <Line maxWidth={48} />
+            <Line maxWidth="48rem" />
           </Row>
         </Column>
       )}

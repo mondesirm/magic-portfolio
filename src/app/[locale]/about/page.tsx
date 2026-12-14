@@ -1,6 +1,5 @@
 import {
   Avatar,
-  Badge,
   Button,
   Column,
   Heading,
@@ -8,8 +7,8 @@ import {
   IconButton,
   Media,
   Meta,
-  Pulse,
   Row,
+  StatusIndicator,
   Schema,
   Tag,
   Text,
@@ -130,18 +129,16 @@ export default async function About({ params }: PageProps) {
             s={{ horizontal: "center" }}
           >
             {about.calendar.display && (
-              <Badge
+              <Tag
+                variant="announce"
                 gap="8"
                 marginBottom="m"
                 background="brand-alpha-weak"
-                // className={styles.blockAlign}
                 href={`/${locale}${booking.path}`}
-                // s={{ style: { alignSelf: "center" } }}
               >
-                <Pulse size="s" />
-                {/* <Icon name="calendar" size="s" onBackground="brand-weak" /> */}
+                <StatusIndicator pulse size="s" />
                 {about.calendar.title}
-              </Badge>
+              </Tag>
             )}
 
             <Heading className={styles.textAlign} variant="display-strong-xl">

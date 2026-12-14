@@ -2,7 +2,8 @@ import "@once-ui-system/core/css/styles.css";
 import "@once-ui-system/core/css/tokens.css";
 import "@/resources/custom.css";
 
-import { Background, Column, Flex, Meta, Particle, RevealFx } from "@once-ui-system/core";
+import { Background, Column, Flex, Meta } from "@once-ui-system/core";
+import { ParticleFx, RevealFx } from "@once-ui-system/fx";
 import classNames from "classnames";
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
@@ -123,9 +124,9 @@ export default async function RootLayout({
             horizontal="center"
             s={{ style: { paddingTop: "32px" } }}
           >
-            <RevealFx fill position="absolute" top="0">
+            <RevealFx fill position="absolute" top="0" translateY={0}>
               <Background {...effects} />
-              <Particle fill interactive position="absolute" />
+              <ParticleFx fill interactive position="absolute" />
             </RevealFx>
 
             <Flex fillWidth minHeight="16" s={{ hide: true }} />

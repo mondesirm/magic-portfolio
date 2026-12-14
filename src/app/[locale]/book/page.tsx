@@ -1,4 +1,5 @@
-import { Column, Heading, Meta, RevealFx, Schema, Text } from "@once-ui-system/core";
+import { Column, Heading, Meta, Schema, Text } from "@once-ui-system/core";
+import { RevealFx } from "@once-ui-system/fx";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { BookingSection } from "@/components/booking/BookingList";
@@ -30,14 +31,14 @@ export default async function BookPage({ params }: PageProps) {
           </Heading>
         </RevealFx>
 
-        <RevealFx delay={0.2} translateY="8" fillWidth horizontal="center" paddingBottom="32">
+        <RevealFx delay={200} translateY="8" fillWidth horizontal="center" paddingBottom="32">
           <Text wrap="balance" onBackground="neutral-weak" variant="heading-default-xl">
             {booking.description}
           </Text>
         </RevealFx>
       </Column>
 
-      <RevealFx delay={0.4} translateY={8}>
+      <RevealFx delay={400} translateY="8rem">
         <BookingSection cards={booking.cards} />
       </RevealFx>
     </Column>
