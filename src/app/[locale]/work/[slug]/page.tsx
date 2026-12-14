@@ -4,7 +4,6 @@ import {
   Column,
   Heading,
   Line,
-  Meta,
   Row,
   Schema,
   SmartLink,
@@ -19,6 +18,7 @@ import { routing } from "@/i18n/routing";
 import { author, baseURL, renderContent } from "@/resources";
 import type { PageProps, Params } from "@/types";
 import { formatDate } from "@/utils/formatDate";
+import { pageMetadata } from "@/utils/pageMetadata";
 import { getPosts } from "@/utils/utils";
 
 export async function generateStaticParams(): Promise<Params[]> {
@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const t = await getTranslations();
   const { work } = renderContent(t);
 
-  return Meta.generate({
+  return pageMetadata({
     baseURL: `${baseURL}/${locale}`,
     path: `${work.path}/${post.slug}`,
     image: post.metadata.image || `/api/og/generate?title=${post.metadata.title}`,
