@@ -64,7 +64,13 @@ export function Header() {
         className={styles.position}
         s={{ position: "fixed" }}
       >
-        <Row fillWidth paddingLeft="12" vertical="center" textVariant="body-default-s">
+        <Row
+          fillWidth
+          paddingLeft="12"
+          vertical="center"
+          textVariant="body-default-s"
+          className={styles.side}
+        >
           {display.location && <Row s={{ hide: true }}>{person.location}</Row>}
         </Row>
 
@@ -82,6 +88,7 @@ export function Header() {
           radius="m-4"
           shadow="l"
           zIndex={1}
+          className={styles.nav}
         >
           {routes["/"] && (
             <ToggleButton prefixIcon="home" href={`/${locale}`} selected={pathname === "/"} />
@@ -202,6 +209,7 @@ export function Header() {
           horizontal="end"
           vertical="center"
           textVariant="body-default-s"
+          className={styles.sideEnd}
         >
           {i18n && routing.locales.length > 1 && (
             <Row

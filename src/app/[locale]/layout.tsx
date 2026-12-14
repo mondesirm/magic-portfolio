@@ -123,6 +123,9 @@ export default async function RootLayout({
             horizontal="center"
             s={{ style: { paddingTop: "32px" } }}
           >
+            <a className="skip-link" href="#content">
+              {locale.startsWith("fr") ? "Aller au contenu" : "Skip to content"}
+            </a>
             <RevealFx fill position="absolute" top="0">
               <Background {...effects} />
               <Particle fill interactive position="absolute" />
@@ -131,7 +134,7 @@ export default async function RootLayout({
             <Flex fillWidth minHeight="16" s={{ hide: true }} />
             <Header />
 
-            <Flex fillWidth padding="l" horizontal="center" flex={1}>
+            <Flex id="content" fillWidth padding="l" horizontal="center" flex={1}>
               <RouteGuard>{children}</RouteGuard>
             </Flex>
 
