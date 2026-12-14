@@ -20,7 +20,7 @@
     "description": "Le portfolio de {name}, présentant son travail en tant que {role}.",
     "headline": "Transformez vos processus opérationnels",
     "featured": {
-      "title": "Mix Massage Art",
+      "title": "Cabinet de bien-être",
       "subtitle": "En vedette"
     },
     "subline": "Je m'appelle {firstName}, un {role} en banlieue parisienne, <br></br>spécialisé dans l'automatisation de processus métier <br></br>et la digitalisation de commerces.",
@@ -57,8 +57,8 @@
           "achievements": [
             "Montée en grade vers chef d'équipe et onboarding des nouveaux arrivant",
             "Prise en charge des projets clients (contact direct et prise de rendez-vous)",
-            "Refonte et intégration <b>WooCommerce</b> pour <b>ProfilPlus Fabricant</b>",
-            "Formulaires de demande de partenariat pour <b>Service Limo Car</b> avec <b>Zoho</b>",
+            "Refonte et intégration <b>WooCommerce</b> pour un client",
+            "Formulaires de demande de partenariat pour un client, avec <b>Zoho</b>",
             "Automatisation des process business clients et interne (<b>Zapier</b> et <b>Zoho</b>) :",
             "Synchronisation journalière d'une base client à travers deux CRM",
             "Envoi d'email d'un classement d'employés en fonction des appels effectués (API)"
@@ -69,9 +69,9 @@
           "role": "Concepteur Application Web et Mobile",
           "achievements": [
             "Migration d'un site de <b>CakePHP</b> vers <b>Laravel</b>",
-            "Application développée avec React Native, <b>Expo</b> et <b>Firebase</b> : <b>GMA Adequa</b>",
-            "Développement de trois sites Web en <b>Laravel</b> : <b>GMA Adequa</b>, <b>Rentor</b> et <b>Triber</b>",
-            "Développement de deux sites Web en <b>WordPress</b> : <b>Vizio</b> et <b>Hackers Corporation</b>"
+            "Une application en React Native, <b>Expo</b> et <b>Firebase</b> pour un client",
+            "Trois sites en <b>Laravel</b>, dont un pour ce même client",
+            "Deux sites en <b>WordPress</b>, dont le site de l'entreprise"
           ]
         },
         {

@@ -67,7 +67,7 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
           </Text>
         </Row>
       ),
-      href: "/work/mixmassage.art",
+      href: "/work/wellness-studio",
     },
     subline: (
       <RichText>
@@ -131,15 +131,7 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
               {(tags) => t.rich(`about.work.experiences.0.achievements.${index}`, tags)}
             </RichText>
           )),
-          images: [
-            // optional: leave the array empty if you don't want to display images
-            {
-              src: "/images/projects/mixmassage.art/logo.png",
-              alt: "Mix Massage Art",
-              width: 3,
-              height: 3,
-            },
-          ],
+          images: [],
         },
         {
           company: "Hackers Corporation · Paris 12e",
@@ -245,14 +237,7 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
             { name: "Figma", icon: "figma" },
           ],
           // optional: leave the array empty if you don't want to display images
-          images: [
-            {
-              src: "/images/projects/mixmassage.art/og.gif",
-              alt: "Mix Massage Art",
-              width: 16,
-              height: 9,
-            },
-          ],
+          images: [],
         },
       ],
     },

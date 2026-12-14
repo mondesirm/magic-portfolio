@@ -57,14 +57,14 @@ const home: Home = {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Mix Massage Art</strong>{" "}
+        <strong className="ml-4">Wellness studio</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
           Featured work
         </Text>
       </Row>
     ),
-    href: "/work/mixmassage.art",
+    href: "/work/wellness-studio",
   },
   subline: (
     <>
@@ -127,15 +127,7 @@ const about: About = {
             automation
           </>,
         ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/mixmassage.art/logo.png",
-            alt: "Mix Massage Art",
-            width: 3,
-            height: 3,
-          },
-        ],
+        images: [],
       },
       {
         timeframe: ["2021-09", "2023-06"],
@@ -145,10 +137,10 @@ const about: About = {
           <>Promotion to team lead and onboarding of new hires</>,
           <>Handling client projects (direct contact and appointment scheduling)</>,
           <>
-            Redesign and integration of <b>WooCommerce</b> for <b>ProfilPlus Fabricant</b>
+            Redesign and integration of <b>WooCommerce</b> for a client
           </>,
           <>
-            Partnership request forms for <b>Service Limo Car</b> with <b>Zoho</b>
+            Partnership request forms for a client, built with <b>Zoho</b>
           </>,
           <>
             Automation of business processes for clients and internal use (<b>Zapier</b> and{" "}
@@ -168,15 +160,14 @@ const about: About = {
             One site migration from <b>CakePHP</b> to <b>Laravel</b>
           </>,
           <>
-            One application developed with <b>React Native</b>, <b>Expo</b> and <b>Firebase</b>:{" "}
-            <b>GMA Adequa</b>
+            One application developed with <b>React Native</b>, <b>Expo</b> and <b>Firebase</b> for a
+            client
           </>,
           <>
-            Three websites developed with <b>Laravel</b>: <b>GMA Adequa</b>, <b>Rentor</b> et{" "}
-            <b>Triber</b>
+            Three websites developed with <b>Laravel</b>, one of them for that same client
           </>,
           <>
-            Two websites developed with <b>WordPress</b>: <b>Vizio</b> et <b>Hackers Corporation</b>
+            Two websites developed with <b>WordPress</b>, including the company's own site
           </>,
         ],
         images: [],
@@ -290,14 +281,7 @@ const about: About = {
           },
         ],
         // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/mixmassage.art/og.gif",
-            alt: "Mix Massage Art",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
     ],
   },
