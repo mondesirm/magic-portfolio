@@ -2,11 +2,8 @@
 
 import {
   type BorderStyle,
-  type ChartMode,
-  type ChartVariant,
   DataThemeProvider,
   IconProvider,
-  LayoutProvider,
   type NeutralColor,
   type ScalingSize,
   type Schemes,
@@ -17,6 +14,8 @@ import {
   ToastProvider,
   type TransitionStyle,
 } from "@once-ui-system/core";
+import type { ChartMode, ChartVariant } from "@once-ui-system/core/data";
+import { LayoutProvider } from "@once-ui-system/core/next";
 import { dataStyle, style } from "../resources";
 import { iconLibrary } from "../resources/icons";
 
@@ -37,7 +36,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
         <DataThemeProvider
           variant={dataStyle.variant as ChartVariant}
           mode={dataStyle.mode as ChartMode}
-          height={dataStyle.height}
+          height={`${dataStyle.height}rem`}
           axis={{
             stroke: dataStyle.axis.stroke,
           }}
