@@ -77,6 +77,16 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
       </RichText>
     ),
     latest: t("home.latest"),
+    now: {
+      title: t("home.now.title"),
+      description: <>{t("home.now.description")}</>,
+    },
+    dimensions: [
+      { label: t("home.dimensions.tech"), href: "/tech" },
+      { label: t("home.dimensions.art"), href: "/art" },
+      { label: t("home.dimensions.music"), href: "/music" },
+      { label: t("home.dimensions.lab"), href: "/lab" },
+    ],
   };
 
   const about: About = {
@@ -105,17 +115,7 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
     intro: {
       display: true,
       title: t("about.intro.title"),
-      description: (
-        <RichText>
-          {(tags) =>
-            t.rich("about.intro.description", {
-              ...tags,
-              location: person.location.split("/")[1]?.replace("_", " "),
-              role: person.role,
-            })
-          }
-        </RichText>
-      ),
+      description: <>{t("about.intro.description")}</>,
     },
     work: {
       display: true, // set to false to hide this section
@@ -180,41 +180,18 @@ const createI18nContent = (t: Awaited<ReturnType<typeof getTranslations>>) => {
       ],
     },
     studies: {
-      display: true, // set to false to hide this section
+      display: true,
       title: t("about.studies.title"),
       courses: [
         {
           timeframe: ["2026", "2027"],
-          school: "École Decode · Paris 11e",
+          school: ".decode",
           degree: t("about.studies.courses.0.degree"),
-          achievements: Array.from({ length: 0 }, (_, index) => (
-            // biome-ignore lint/suspicious/noArrayIndexKey: static list
-            <RichText key={index}>
-              {(tags) => t.rich(`about.studies.courses.0.achievements.${index}`, tags)}
-            </RichText>
-          )),
         },
         {
           timeframe: ["2020", "2023"],
-          school: "École Supérieure du Génie Informatique · Paris 12e",
+          school: "ESGI",
           degree: t("about.studies.courses.1.degree"),
-          achievements: Array.from({ length: 3 }, (_, index) => (
-            // biome-ignore lint/suspicious/noArrayIndexKey: static list
-            <RichText key={index}>
-              {(tags) => t.rich(`about.studies.courses.1.achievements.${index}`, tags)}
-            </RichText>
-          )),
-        },
-        {
-          timeframe: ["2016", "2020"],
-          school: "Lycée et UFA Robert Schuman · Dugny (93)",
-          degree: t("about.studies.courses.2.degree"),
-          achievements: Array.from({ length: 1 }, (_, index) => (
-            // biome-ignore lint/suspicious/noArrayIndexKey: static list
-            <RichText key={index}>
-              {(tags) => t.rich(`about.studies.courses.2.achievements.${index}`, tags)}
-            </RichText>
-          )),
         },
       ],
     },

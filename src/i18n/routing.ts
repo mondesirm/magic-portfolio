@@ -14,9 +14,14 @@ export const routing = defineRouting({
       fr: "/projets/[[...slug]]",
     },
     "/blog": "/blog",
+    "/book": "/book",
     "/gallery": {
       fr: "/gallerie",
     },
+    "/tech": "/tech",
+    "/art": "/art",
+    "/music": "/music",
+    "/lab": "/lab",
   },
 });
 

@@ -74,6 +74,16 @@ const home: Home = {
     </>
   ),
   latest: "Latest from the blog",
+  now: {
+    title: "Now",
+    description: <>AI Integration Engineer at _decode pro, in Paris.</>,
+  },
+  dimensions: [
+    { label: "Tech", href: "/tech" },
+    { label: "Art", href: "/art" },
+    { label: "Music", href: "/music" },
+    { label: "Lab", href: "/lab" },
+  ],
 };
 
 const about: About = {
@@ -100,9 +110,9 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        I am a {person.location.split("/")[1]?.replace("_", " ")}-based {person.role}, with a
-        passion for integrating digital tools into business processes. My work covers Web and mobile
-        application design, automation, and website creation for small businesses.
+        I'm an AI Integration Engineer at _decode pro, in Paris. In 6th grade I found out I could
+        program games on a calculator — the first time a machine did exactly what I asked. Sites,
+        automations, and integrations since then are the same habit.
       </>
     ),
   },
@@ -202,43 +212,19 @@ const about: About = {
     ],
   },
   studies: {
-    display: true, // set to false to hide this section
-    title: "Studies",
+    display: true,
+    title: "Education",
     courses: [
       {
         timeframe: ["2026", "2027"],
-        school: "École Decode · Paris 11e",
-        degree: "Master's Degree in No-Code, Automation & AI",
+        school: ".decode",
+        degree: "Mastère (5th-year programme), .decode, 2026–2027",
       },
       {
         timeframe: ["2020", "2023"],
-        school: "École Supérieure du Génie Informatique · Paris 12e",
-        degree: "Bachelor and Master's Degree in Web Engineering",
-        achievements: [
-          <>
-            Full-stack development: <b>JS</b> / <b>PHP</b> / <b>Django</b> frameworks, including one
-            built from scratch
-          </>,
-          <>
-            Real-time applications: <b>React Native</b>, <b>Flutter</b> / <b>SSE</b>, polling,{" "}
-            <b>WebRTC</b> and <b>WebSocket</b>
-          </>,
-          <>
-            DevOps Engineering (environments and cloud): <b>Docker</b>, <b>Kubernetes</b>,{" "}
-            <b>Azure</b> and <b>Terraform</b>
-          </>,
-        ],
-      },
-      {
-        timeframe: ["2016", "2020"],
-        school: "Lycée et UFA Robert Schuman · Dugny (93)",
-        degree: "BAC STI2D Option SIN + BTS SIO Option SLAM",
-        achievements: [
-          <>
-            Controlling a 3D-printed robotic hand via an <b>Android</b> app, <b>Bluetooth</b>, or
-            muscle activity sensors: logic developed with <b>Arduino</b>
-          </>,
-        ],
+        school: "ESGI",
+        degree:
+          "ESGI, Paris, 2020–2023. TODO for Malik: confirm the diploma these dates support. Not stated as a completed Master's.",
       },
     ],
   },
@@ -306,9 +292,9 @@ const about: About = {
 const book: Book = {
   path: "/book",
   image: "/images/og/home.png",
-  label: "Book",
-  title: `Book a call with ${person.name}`,
-  description: `Choose the right call type to start the conversation with ${person.name}.`,
+  label: "Contact",
+  title: "Contact",
+  description: "Book a call, or find me on LinkedIn and GitHub.",
   cta: "Book a call",
   section: {
     title: "Choose the right call",

@@ -33,6 +33,10 @@ const routes: RoutesConfig = {
   "/work": true,
   "/blog": true,
   "/gallery": false,
+  "/tech": true,
+  "/art": true,
+  "/music": true,
+  "/lab": true,
 };
 
 const display: DisplayConfig = {
