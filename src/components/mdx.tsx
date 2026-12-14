@@ -3,7 +3,6 @@ import {
   AccordionGroup,
   Button,
   Card,
-  CodeBlock,
   Column,
   Feedback,
   Grid,
@@ -22,6 +21,7 @@ import {
   Text,
   type TextProps,
 } from "@once-ui-system/core";
+import { CodeBlock } from "@once-ui-system/core/code";
 import { MDXRemote, type MDXRemoteProps } from "next-mdx-remote/rsc";
 import type React from "react";
 import type { ReactNode } from "react";
@@ -169,7 +169,7 @@ function createListItem({ children }: { children: ReactNode }) {
 function createHR() {
   return (
     <Row fillWidth horizontal="center">
-      <Line marginY={2} maxWidth={4} />
+      <Line marginY="2rem" maxWidth="4rem" />
     </Row>
   );
 }

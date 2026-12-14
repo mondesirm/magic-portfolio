@@ -36,7 +36,45 @@ import {
 
 import { SiCanva, SiFigma, SiNextdotjs, SiPrisma, SiTypescript } from "react-icons/si";
 
-export const iconLibrary: Record<string, IconType> = {
+declare module "@once-ui-system/core" {
+  interface IconLibraryOverrides {
+    arrowUpRight: true;
+    arrowRight: true;
+    email: true;
+    globe: true;
+    person: true;
+    grid: true;
+    book: true;
+    openLink: true;
+    calendar: true;
+    home: true;
+    gallery: true;
+    discord: true;
+    eye: true;
+    eyeOff: true;
+    github: true;
+    linkedin: true;
+    x: true;
+    twitter: true;
+    threads: true;
+    arrowUpRightFromSquare: true;
+    document: true;
+    rocket: true;
+    typescript: true;
+    nextjs: true;
+    prisma: true;
+    canva: true;
+    figma: true;
+    facebook: true;
+    pinterest: true;
+    whatsapp: true;
+    reddit: true;
+    telegram: true;
+    instagram: true;
+  }
+}
+
+export const iconLibrary = {
   arrowUpRight: HiArrowUpRight,
   arrowRight: HiArrowRight,
   email: HiEnvelope,
@@ -70,7 +108,7 @@ export const iconLibrary: Record<string, IconType> = {
   reddit: FaReddit,
   telegram: FaTelegram,
   instagram: FaInstagram,
-};
+} satisfies Record<string, IconType>;
 
 export type IconLibrary = typeof iconLibrary;
 export type IconName = keyof IconLibrary;
