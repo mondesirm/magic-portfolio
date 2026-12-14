@@ -12,6 +12,26 @@
   .position {
     top: auto;
     bottom: var(--static-space-24);
+    box-sizing: border-box;
+    max-width: 100%;
+    padding-inline: 8px;
+  }
+
+  .side {
+    display: none;
+  }
+
+  .sideEnd {
+    flex: 0 0 auto;
+    width: auto;
+    padding-right: 4px;
+  }
+
+  .nav {
+    min-width: 0;
+    max-width: 100%;
+    gap: 2px;
+    padding: 2px;
   }
 
   .mask {

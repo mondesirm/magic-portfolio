@@ -43,7 +43,7 @@ export default async function Home({ params }: PageProps) {
       <Column center>
         <Column maxWidth="s" align="center">
           {home.featured.display && (
-            <RevealFx center fillWidth paddingY="32">
+            <RevealFx className="texts-reveal" speed={500} center fillWidth paddingY="32">
               <Badge
                 paddingX="8"
                 paddingY="4"
@@ -61,22 +61,47 @@ export default async function Home({ params }: PageProps) {
             </RevealFx>
           )}
 
-          <RevealFx translateY="4" fillWidth horizontal="center" paddingBottom="16">
+          <RevealFx
+            className="texts-reveal"
+            speed={500}
+            delay={0.04}
+            translateY={0.75}
+            fillWidth
+            horizontal="center"
+            paddingBottom="16"
+          >
             <Heading wrap="balance" variant="display-strong-l">
               {home.headline}
             </Heading>
           </RevealFx>
 
-          <RevealFx delay={0.2} translateY="8" fillWidth horizontal="center" paddingBottom="32">
+          <RevealFx
+            className="texts-reveal"
+            speed={500}
+            delay={0.08}
+            translateY={0.75}
+            fillWidth
+            horizontal="center"
+            paddingBottom="32"
+          >
             <Text wrap="balance" onBackground="neutral-weak" variant="heading-default-xl">
               {home.subline}
             </Text>
           </RevealFx>
 
-          <RevealFx delay={0.4} paddingTop="12" horizontal="center" paddingLeft="12">
+          <RevealFx
+            className="texts-reveal"
+            speed={500}
+            delay={0.12}
+            translateY={0.75}
+            paddingTop="12"
+            horizontal="center"
+            paddingLeft="12"
+          >
             <Row gap="12" wrap horizontal="center" vertical="center">
               <Button
                 id={about.label}
+                className="learn-more"
                 data-border="rounded"
                 href={`/${locale}${about.path}`}
                 variant="secondary"
@@ -100,6 +125,7 @@ export default async function Home({ params }: PageProps) {
 
               <Button
                 id={booking.label}
+                className="learn-more"
                 arrowIcon
                 size="m"
                 variant="primary"
@@ -114,7 +140,7 @@ export default async function Home({ params }: PageProps) {
         </Column>
       </Column>
 
-      <RevealFx delay={0.4} translateY={8}>
+      <RevealFx className="texts-reveal" speed={500} delay={0.16} translateY={0.75}>
         <BookingSection cards={booking.cards} />
       </RevealFx>
 
@@ -122,7 +148,7 @@ export default async function Home({ params }: PageProps) {
         <BookingHoverCards cards={booking.cards} />
       </RevealFx> */}
 
-      <RevealFx delay={0.6} translateY={8}>
+      <RevealFx className="texts-reveal" speed={500} delay={0.2} translateY={0.75}>
         <Projects range={[1, 1]} locale={locale} />
       </RevealFx>
 
