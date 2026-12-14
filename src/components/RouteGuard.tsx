@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Column, Flex, Heading, PasswordInput, Spinner } from "@once-ui-system/core";
+import { Button, Column, Flex, Heading, Input, Spinner } from "@once-ui-system/core";
 import { redirect } from "next/navigation";
 import { useEffect, useState } from "react";
 import { usePathname } from "@/i18n/routing";
@@ -88,14 +88,15 @@ const RouteGuard: React.FC<RouteGuardProps> = ({ children }) => {
 
   if (isPasswordRequired && !isAuthenticated) {
     return (
-      <Column paddingY="128" maxWidth={24} gap="24" center>
+      <Column paddingY="128" maxWidth="24rem" gap="24" center>
         <Heading align="center" wrap="balance">
           This page is password protected
         </Heading>
 
         <Column fillWidth gap="8" horizontal="center">
-          <PasswordInput
+          <Input
             id="password"
+            type="password"
             label="Password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}

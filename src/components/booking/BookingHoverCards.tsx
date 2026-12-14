@@ -18,12 +18,12 @@ export function BookingHoverCards({ cards }: BookingHoverCardsProps) {
               padding="20"
               gap="20"
               radius="l"
-              maxWidth={24}
+              maxWidth="24rem"
               background="page"
               border="neutral-alpha-weak"
             >
               <Row gap="20" fillWidth vertical="center">
-                <Avatar size={3} src="/images/avatar.jpg" />
+                <Avatar size="3rem" src="/images/avatar.jpg" />
 
                 <Column gap="4">
                   <Text variant="heading-strong-m">{card.title}</Text>
