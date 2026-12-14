@@ -1,4 +1,4 @@
-import { Card, Column, Heading, Row, SmartLink, Tag, Text, TiltFx } from "@once-ui-system/core";
+import { Card, Column, Heading, Row, SmartLink, Tag, Text } from "@once-ui-system/core";
 import type { BookingCard } from "@/types";
 
 type BookingSectionProps = {
@@ -9,8 +9,8 @@ export function BookingSection({ cards }: BookingSectionProps) {
   return (
     <Row fillWidth gap="16" s={{ direction: "column" }}>
       {cards.map((card) => (
-        <SmartLink key={card.title} href={card.href} fillWidth unstyled>
-          <TiltFx fillHeight fillWidth>
+        <SmartLink key={card.title} className="booking-link" href={card.href} fillWidth unstyled>
+          <Column className="beam" fillHeight fillWidth radius="l-4">
             <Card
               gap="16"
               fillWidth
@@ -39,7 +39,7 @@ export function BookingSection({ cards }: BookingSectionProps) {
                 </Text>
               </Column>
             </Card>
-          </TiltFx>
+          </Column>
         </SmartLink>
       ))}
     </Row>

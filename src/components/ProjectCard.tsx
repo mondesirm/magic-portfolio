@@ -10,6 +10,7 @@ import {
   Text,
 } from "@once-ui-system/core";
 import { useTranslations } from "next-intl";
+import { useEffect, useState } from "react";
 
 interface ProjectCardProps {
   href: string;
@@ -32,12 +33,25 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
   link,
 }) => {
   const t = useTranslations();
+  const [reduceMotion, setReduceMotion] = useState(false);
+
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const sync = () => setReduceMotion(media.matches);
+    sync();
+    media.addEventListener("change", sync);
+    return () => media.removeEventListener("change", sync);
+  }, []);
 
   return (
     <Column fillWidth gap="m">
       <Carousel
         sizes="(max-width: 960px) 100vw, 960px"
-        play={{ auto: true, interval: 5000, controls: true, progress: true }}
+        play={
+          reduceMotion
+            ? { auto: false, controls: true }
+            : { auto: true, interval: 5000, controls: true, progress: true }
+        }
         items={images.map((slide) => ({ slide, alt: title }))}
       />
 
@@ -70,6 +84,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
             <Flex gap="24" wrap>
               {content?.trim() && (
                 <SmartLink
+                  className="learn-more"
                   href={href}
                   suffixIcon="arrowRight"
                   style={{ margin: "0", width: "fit-content" }}
@@ -80,6 +95,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
 
               {link && (
                 <SmartLink
+                  className="learn-more"
                   href={link}
                   suffixIcon="arrowUpRightFromSquare"
                   style={{ margin: "0", width: "fit-content" }}

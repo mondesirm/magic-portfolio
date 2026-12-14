@@ -31,12 +31,16 @@ import {
   PiGridFourDuotone,
   PiHouseDuotone,
   PiImageDuotone,
+  PiMoonDuotone,
+  PiSunDuotone,
   PiUserCircleDuotone,
 } from "react-icons/pi";
 
 import { SiCanva, SiFigma, SiNextdotjs, SiPrisma, SiTypescript } from "react-icons/si";
 
 export const iconLibrary: Record<string, IconType> = {
+  light: PiSunDuotone,
+  dark: PiMoonDuotone,
   arrowUpRight: HiArrowUpRight,
   arrowRight: HiArrowRight,
   email: HiEnvelope,
