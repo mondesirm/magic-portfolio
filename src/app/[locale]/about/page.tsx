@@ -47,19 +47,17 @@ export default async function About({ params }: PageProps) {
       items: about.work.experiences.map((experience) => experience.role),
     },
     {
-      title: about.studies.title,
-      display: about.studies.display,
-      items: about.studies.courses.map((course) => course.degree),
-    },
-    {
       title: about.skills.title,
       display: about.skills.display,
       items: about.skills.categories.map((category) => category.title),
     },
+    {
+      title: about.studies.title,
+      display: about.studies.display,
+    },
   ];
 
   const experienceOptions: DateTimeFormatOptions = { year: "numeric", month: "short" };
-  const courseOptions: DateTimeFormatOptions = { year: "numeric" };
 
   return (
     <Column maxWidth="m">
@@ -153,7 +151,7 @@ export default async function About({ params }: PageProps) {
               variant="display-default-xs"
               onBackground="neutral-weak"
             >
-              {person.role}
+              {t("about.role")}
             </Text>
 
             {social.length > 0 && (
@@ -274,48 +272,6 @@ export default async function About({ params }: PageProps) {
             </>
           )}
 
-          {about.studies.display && (
-            <>
-              <Heading as="h2" id={about.studies.title} variant="display-strong-s" marginBottom="m">
-                {about.studies.title}
-              </Heading>
-
-              <Timeline
-                items={about.studies.courses.map((course, i) => ({
-                  state: i === 0 ? "active" : "success",
-                  marker: i !== 0 && <Icon name="check" size="xl" onBackground="accent-strong" />,
-                  label: (
-                    <Row wrap fillWidth horizontal="between" vertical="center">
-                      <Text id={course.degree} variant="heading-strong-l">
-                        {course.degree}
-                      </Text>
-
-                      <Text variant="heading-default-xs" onBackground="neutral-weak">
-                        {format.dateTime(new Date(course.timeframe[0]), courseOptions)} →{" "}
-                        {format.dateTime(new Date(course.timeframe[1]), courseOptions)}
-                      </Text>
-                    </Row>
-                  ),
-                  description: course.school,
-                  children: !!course.achievements?.length && (
-                    <Column as="ul" gap="16">
-                      {course.achievements?.map((achievement, j) => (
-                        <Text
-                          as="li"
-                          variant="body-default-m"
-                          // biome-ignore lint/suspicious/noArrayIndexKey: static list
-                          key={`${course.school}-${j}`}
-                        >
-                          {achievement}
-                        </Text>
-                      ))}
-                    </Column>
-                  ),
-                }))}
-              />
-            </>
-          )}
-
           {about.skills.display && (
             <>
               <Heading as="h2" id={about.skills.title} variant="display-strong-s" marginBottom="40">
@@ -369,6 +325,26 @@ export default async function About({ params }: PageProps) {
                 ))}
               </Column>
             </>
+          )}
+
+          {about.studies.display && (
+            <Column fillWidth gap="8" marginTop="xl" id={about.studies.title}>
+              <Heading as="h2" variant="heading-strong-s">
+                {about.studies.title}
+              </Heading>
+              <Column as="ul" gap="8">
+                {about.studies.courses.map((course) => (
+                  <Text
+                    as="li"
+                    key={course.degree}
+                    variant="body-default-s"
+                    onBackground="neutral-weak"
+                  >
+                    {course.degree}
+                  </Text>
+                ))}
+              </Column>
+            </Column>
           )}
         </Column>
       </Row>

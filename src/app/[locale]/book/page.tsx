@@ -1,4 +1,4 @@
-import { Column, Heading, Meta, RevealFx, Schema, Text } from "@once-ui-system/core";
+import { Button, Column, Heading, Meta, RevealFx, Row, Schema, Text } from "@once-ui-system/core";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { BookingSection } from "@/components/booking/BookingList";
@@ -17,7 +17,8 @@ export default async function BookPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
-  const { booking } = renderContent(t);
+  const { booking, social } = renderContent(t);
+  const contactLinks = social.filter((item) => item.name === "LinkedIn" || item.name === "GitHub");
 
   return (
     <Column maxWidth="m" gap="xl" paddingY="12" horizontal="center">
@@ -35,6 +36,23 @@ export default async function BookPage({ params }: PageProps) {
             {booking.description}
           </Text>
         </RevealFx>
+
+        <Row gap="8" wrap horizontal="center">
+          {contactLinks.map(
+            (item) =>
+              item.link && (
+                <Button
+                  key={item.name}
+                  href={item.link}
+                  prefixIcon={item.icon}
+                  label={item.name}
+                  size="s"
+                  weight="default"
+                  variant="secondary"
+                />
+              ),
+          )}
+        </Row>
       </Column>
 
       <RevealFx delay={0.4} translateY={8}>

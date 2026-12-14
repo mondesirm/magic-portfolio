@@ -1,13 +1,15 @@
 "use client";
 
 import { IconButton, Row, SmartLink, Text } from "@once-ui-system/core";
+import { useParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { renderContent } from "@/resources";
 import styles from "./Footer.module.scss";
 
 export const Footer = () => {
   const t = useTranslations();
-  const { person, social } = renderContent(t);
+  const { locale } = useParams<{ locale: string }>();
+  const { person, social, home } = renderContent(t);
 
   return (
     <Row
@@ -35,7 +37,12 @@ export const Footer = () => {
         </Text>
       </Text>
 
-      <Row gap="16">
+      <Row gap="12" wrap vertical="center">
+        {home.dimensions.map((dimension) => (
+          <SmartLink key={dimension.href} href={`/${locale}${dimension.href}`}>
+            {dimension.label}
+          </SmartLink>
+        ))}
         {social.map(
           ({ name, link, icon }) =>
             link && (

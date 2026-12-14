@@ -114,6 +114,28 @@ export default async function Home({ params }: PageProps) {
         </Column>
       </Column>
 
+      <Column fillWidth maxWidth="s" gap="16" horizontal="center">
+        <Heading as="h2" variant="heading-strong-l">
+          {home.now.title}
+        </Heading>
+        <Text wrap="balance" onBackground="neutral-weak" variant="body-default-l" align="center">
+          {home.now.description}
+        </Text>
+        <Row gap="8" wrap horizontal="center">
+          {home.dimensions.map((dimension) => (
+            <Button
+              key={dimension.href}
+              href={`/${locale}${dimension.href}`}
+              variant="secondary"
+              size="s"
+              weight="default"
+            >
+              {dimension.label}
+            </Button>
+          ))}
+        </Row>
+      </Column>
+
       <RevealFx delay={0.4} translateY={8}>
         <BookingSection cards={booking.cards} />
       </RevealFx>
